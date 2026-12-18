@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Launcher</string>
+    <string name="settings_title">Launcher Settings</string>
+    <string name="hidden_apps_title">Hidden Apps</string>
+    <string name="home_gesture_hint">Swipe up for apps · Swipe down to search</string>
+    <string name="search_apps_hint">Search apps, contacts, math…</string>
+    <string name="no_apps_in_category">No apps in this category yet</string>
+    <string name="no_matching_apps">No matching apps or contacts</string>
+    <string name="choose_theme">Choose Theme</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="create">Create</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="unlock">Unlock</string>
+    <string name="disable">Disable</string>
+    <string name="enable">Enable</string>
+
+    <string name="google_search_hint">Search Google…</string>
+    <string name="voice_search">Voice Search</string>
+    <string name="google_search_unavailable">Google Search app not available</string>
+    <string name="voice_search_unavailable">Voice search not available</string>
+    <string name="widgets_tag_label">WIDGETS</string>
+    <string name="add_widget_chip">+ Add Widget</string>
+    <string name="add_home_widget">Add Home Widget</string>
+    <string name="no_widgets_installed">No Android widgets available on this device</string>
+    <string name="widget_bind_failed">Could not add selected widget</string>
+    <string name="widget_options_title">Widget Options</string>
+    <string name="widget_resize_height">Resize Widget Height</string>
+    <string name="widget_move_zone">Change Position (Stack / Top / Middle / Bottom)</string>
+    <string name="widget_choose_zone_title">Where to place widget?</string>
+    <string name="remove_widget">Remove Widget</string>
+    <string name="widget_height_compact">Compact (90dp)</string>
+    <string name="widget_height_medium">Medium (140dp)</string>
+    <string name="widget_height_tall">Tall (200dp)</string>
+    <string name="widget_height_xlarge">Extra Tall (260dp)</string>
+    <string name="pin_app_here">Pin App to This Spot</string>
+    <string name="add_flower_widget">Add Flower / Shaped App Widget</string>
+    <string name="flower_widget_title">Flower App Cluster</string>
+    <string name="flower_pick_app">Choose App for Petal %1$d</string>
+    <string name="flower_clear_petal">Clear This Slot</string>
+    <string name="flower_change_shape">Change Shape (Flower / Honeycomb / Ring)</string>
+    <string name="flower_move_zone">Move Position (Top / Middle / Bottom)</string>
+    <string name="flower_remove">Remove Flower Widget</string>
+    <string name="notifications_unavailable">Could not expand notification shade</string>
+    <string name="action_notifications">Notifications</string>
+
+    <string name="chip_find_apps">Find Apps</string>
+    <string name="chip_quick_notes">Quick Notes</string>
+    <string name="chip_screenshots">Screenshots</string>
+    <string name="speed_dial_title">SPEED DIAL</string>
+    <string name="speed_dial_tap_hint">Tap to dial · Hold to edit</string>
+    <string name="speed_dial_add">Add</string>
+    <string name="routines_stack_title">MODES &amp; ROUTINES</string>
+    <string name="routines_hold_hint">Hold tile to customize</string>
+    <string name="widget_stack_customize">⚙ Stack</string>
+    <string name="widget_stack_title">Widget Stack</string>
+    <string name="stack_toggle_search">Google Search Card</string>
+    <string name="stack_toggle_speed_dial">Speed Dial (4 Contacts)</string>
+    <string name="stack_toggle_routines">Modes &amp; Routines + Screenshots</string>
+    <string name="stack_add_system_widget">+ Add Android System Widget</string>
+    <string name="stack_manage_widgets">Manage System Widgets</string>
+    <string name="pick_from_contacts">Pick from Phone Contacts</string>
+    <string name="enter_contact_manually">Enter Name &amp; Number</string>
+    <string name="contact_name_hint">Contact Name (e.g. Ammi)</string>
+    <string name="contact_phone_hint">Phone Number</string>
+    <string name="contact_call">Call (Dial)</string>
+    <string name="contact_whatsapp">WhatsApp Chat</string>
+    <string name="contact_sms">Send SMS</string>
+    <string name="contact_edit">Change Contact</string>
+    <string name="contact_clear">Clear Slot</string>
+    <string name="choose_routine_action">Customize Tile %1$d</string>
+    <string name="routine_custom_label_hint">Tile label</string>
+    <string name="screenshots_unavailable">Opening Gallery / Photos</string>
+    <string name="dnd_permission_needed">Opening Do Not Disturb settings</string>
+    <string name="drawer_search_desc">Search Apps</string>
+
+    <string name="reorder_home_apps">Drag Anywhere on Home</string>
+    <string name="drag_reorder_banner">Drag any icon or folder to any slot on Home</string>
+
+    <string name="create_folder_title">Create Smart Folder</string>
+    <string name="folder_name_hint">Folder Name (e.g. Banking)</string>
+    <string name="folder_name_required">Enter a folder name</string>
+    <string name="folder_empty">No apps in this folder yet</string>
+    <string name="folder_created_toast">Folder "%1$s" created</string>
+    <string name="manage_folder_apps">Edit Folder Apps</string>
+    <string name="rename_folder">Rename Folder</string>
+    <string name="delete_folder">Delete Folder</string>
+    <string name="delete_folder_confirm">Remove folder "%1$s"? Your apps will remain in the drawer.</string>
+    <string name="no_folders_yet">No smart folders yet. Create one from Home or Menu.</string>
+    <string name="add_to_which_folder">Add %1$s to Folder</string>
+    <string name="create_new_folder">+ Create New Folder</string>
+
+    <string name="quick_notes_title">Quick Notes</string>
+    <string name="quick_notes_hint">Write quick reminders, numbers, or tasks… Saved automatically.</string>
+
+    <string name="option_launch">Open App</string>
+    <string name="option_pin_home">Pin to Home Screen</string>
+    <string name="option_unpin_home">Unpin from Home</string>
+    <string name="option_move_top">Move to Top Row</string>
+    <string name="option_move_up">Move Up ↑</string>
+    <string name="option_move_down">Move Down ↓</string>
+    <string name="option_move_left">Move Left ←</string>
+    <string name="option_move_right">Move Right →</string>
+    <string name="option_drag_reorder">Drag Anywhere on Home</string>
+    <string name="option_add_to_folder">Add to Smart Folder</string>
+    <string name="option_move_category">Move to Category</string>
+    <string name="option_rename_app">Rename App</string>
+    <string name="option_lock_app">Lock App (PIN / Biometric)</string>
+    <string name="option_unlock_app">Remove App Lock</string>
+    <string name="option_hide_app">Hide App</string>
+    <string name="option_unhide_app">Unhide App</string>
+    <string name="option_app_info">App Info</string>
+    <string name="option_uninstall">Uninstall App</string>
+    <string name="uninstall_not_supported">Opening App Info to uninstall or disable</string>
+
+    <string name="loading_apps_wait">Loading apps, please wait…</string>
+    <string name="app_pinned_toast">%1$s pinned to Home</string>
+    <string name="app_unpinned_toast">%1$s unpinned from Home</string>
+    <string name="app_hidden_toast">%1$s hidden from drawer</string>
+    <string name="app_locked_toast">%1$s locked</string>
+    <string name="app_unlocked_toast">%1$s unlocked</string>
+    <string name="app_renamed_toast">Updated label to %1$s</string>
+    <string name="rename_app_title">Rename %1$s</string>
+    <string name="rename_app_hint">Custom name (leave blank to reset)</string>
+    <string name="set_pin_first">Enable Vault PIN in Settings first to lock individual apps</string>
+    <string name="unlock_app_title">Unlock %1$s</string>
+    <string name="unlock_app_subtitle">Authenticate to open %1$s</string>
+    <string name="enter_app_pin_prompt">Enter your PIN to open %1$s.</string>
+    <string name="move_to_category">Move %1$s to…</string>
+    <string name="clock_unavailable">Clock app not available</string>
+    <string name="weather_updated">Weather updated · %1$s</string>
+    <string name="weather_error">Could not refresh weather</string>
+    <string name="no_weather_app_refreshed">Weather refreshed · %1$s</string>
+
+    <string name="section_default_launcher">Default Home</string>
+    <string name="set_default_launcher">Set as Default Launcher</string>
+    <string name="manage_pinned_apps">Manage Home Items</string>
+    <string name="select_pinned_apps">Select Home Apps &amp; Folders (Max 25)</string>
+    <string name="smart_folders_label">Manage Smart Folders</string>
+
+    <string name="section_appearance">Theme &amp; Transparency</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_grey">Minimal Grey</string>
+    <string name="dark_mode_label">Dark Mode</string>
+    <string name="transparent_scrim_label">Transparent Wallpaper (Remove Dark Shade)</string>
+    <string name="transparent_widgets_label">Transparent Search &amp; Widget Cards</string>
+    <string name="show_google_search_label">Show Google Search Bar</string>
+
+    <string name="section_grid_icons">Clock, Icons &amp; Layout</string>
+    <string name="clock_size_label">Clock Size</string>
+    <string name="clock_compact">Compact</string>
+    <string name="clock_balanced">Balanced</string>
+    <string name="clock_large">Large</string>
+    <string name="clock_style_label">Clock Style</string>
+    <string name="clock_style_light">Light</string>
+    <string name="clock_style_bold">Bold</string>
+    <string name="clock_style_mono">Mono</string>
+    <string name="time_format_label">Time Format</string>
+
+    <string name="home_columns_label">Home Screen Columns</string>
+    <string name="drawer_columns_label">Drawer Columns</string>
+    <string name="columns_4">4 Columns</string>
+    <string name="columns_5">5 Columns</string>
+    <string name="icon_shape_label">Icon Shape</string>
+    <string name="shape_original">Original</string>
+    <string name="shape_circle">Circle</string>
+    <string name="shape_squircle">Rounded</string>
+    <string name="icon_size_label">Icon Size</string>
+    <string name="icon_size_small">Small</string>
+    <string name="icon_size_medium">Medium</string>
+    <string name="icon_size_large">Large</string>
+    <string name="icon_pack_label">Icon Pack (ADW / Nova)</string>
+    <string name="icon_pack_system">System Default</string>
+    <string name="no_icon_packs_found">No compatible icon packs installed</string>
+    <string name="show_labels_label">Show App Labels</string>
+
+    <string name="section_gestures">Home Gestures</string>
+    <string name="double_tap_label">Double-Tap Empty Space</string>
+    <string name="home_swipe_left_label">Swipe Left on Home</string>
+    <string name="home_swipe_right_label">Swipe Right on Home</string>
+    <string name="two_finger_swipe_label">Two-Finger Swipe Up</string>
+
+    <string name="section_wallpaper">Wallpaper</string>
+    <string name="wallpaper_pick_gallery">Pick from Gallery</string>
+    <string name="wallpaper_use_system">System Wallpaper</string>
+    <string name="wallpaper_use_theme">Theme Canvas</string>
+    <string name="wallpaper_mode_system">Current: System Wallpaper</string>
+    <string name="wallpaper_mode_custom">Current: Custom Gallery Image</string>
+    <string name="wallpaper_mode_solid">Current: Theme Background</string>
+    <string name="wallpaper_system_applied">Using device system wallpaper</string>
+    <string name="wallpaper_theme_applied">Using theme canvas</string>
+    <string name="wallpaper_custom_saved">Custom wallpaper saved</string>
+    <string name="wallpaper_error">Could not load selected image</string>
+
+    <string name="section_weather">Weather (No GPS)</string>
+    <string name="weather_city_hint">City Name (e.g. Gujranwala)</string>
+    <string name="save_city">Save &amp; Update</string>
+    <string name="use_fahrenheit_label">Use Fahrenheit (°F)</string>
+    <string name="weather_tap_action_label">Tap Weather Widget</string>
+    <string name="weather_provider_note">Live card uses Open-Meteo (No GPS). Tapping opens Samsung / System Weather.</string>
+    <string name="city_required">Please enter a city name</string>
+    <string name="fetching_weather">Fetching weather…</string>
+    <string name="city_saved_toast">Weather set to %1$s</string>
+    <string name="weather_city_not_found">Saved "%1$s" (could not verify online)</string>
+
+    <string name="section_categories">Categories &amp; Organization</string>
+    <string name="add_custom_category">Add Category</string>
+    <string name="category_name_hint">Category Name (e.g. Shopping)</string>
+    <string name="choose_category_icon">Choose Icon</string>
+    <string name="category_name_required">Enter a category name</string>
+    <string name="category_created_toast">%1$s added (%2$d apps matched)</string>
+    <string name="edit_category_apps_title">Apps in %1$s</string>
+    <string name="edit_category_style">Edit Name &amp; Icon</string>
+    <string name="edit_category_title">Edit Category</string>
+    <string name="hide_category_label">Hide from Bottom Category Bar</string>
+    <string name="hidden_category_badge">Hidden</string>
+    <string name="cannot_hide_all_categories">At least one category must remain visible</string>
+    <string name="move_up">Move Up</string>
+    <string name="move_down">Move Down</string>
+    <string name="delete_category_title">Delete %1$s?</string>
+    <string name="delete_category_message">Apps in this category will automatically return to their default categories.</string>
+    <string name="tap_category_to_edit">Tap a category to edit apps, use arrows to reorder, or gear to rename/change icon.</string>
+
+    <string name="section_hidden_apps">Hidden &amp; Locked Apps</string>
+    <string name="manage_hidden_apps">Select Hidden Apps</string>
+    <string name="app_lock_manager_label">Per-App Lock Manager</string>
+    <string name="select_locked_apps">Select Locked Apps</string>
+    <string name="pin_lock_label">Require PIN / Biometric</string>
+    <string name="biometric_unlock_label">Allow Biometric Prompt</string>
+    <string name="open_hidden_vault">Open Hidden Apps</string>
+    <string name="select_hidden_apps">Select Apps to Hide</string>
+    <string name="set_pin_title">Set 4-Digit PIN</string>
+    <string name="set_pin_subtitle">Choose at least 4 digits to protect hidden and locked apps.</string>
+    <string name="disable_pin_title">Disable PIN Lock</string>
+    <string name="confirm_pin_disable">Enter your current PIN to disable lock.</string>
+    <string name="pin_hint">PIN</string>
+    <string name="pin_min_digits">PIN must be at least 4 digits</string>
+    <string name="pin_enabled_toast">PIN lock enabled</string>
+    <string name="pin_disabled_toast">PIN lock disabled</string>
+    <string name="unlock_hidden_title">Unlock Hidden Apps</string>
+    <string name="unlock_hidden_subtitle">Authenticate to view hidden applications</string>
+    <string name="enter_pin_prompt">Enter your PIN to view hidden apps.</string>
+    <string name="incorrect_pin">Incorrect PIN</string>
+    <string name="hidden_locked_message">Hidden apps are locked</string>
+    <string name="no_hidden_apps">No hidden apps yet. Select apps to hide in Launcher Settings.</string>
+
+    <string name="section_backup">Backup &amp; Restore</string>
+    <string name="export_backup">Export Settings JSON</string>
+    <string name="import_backup">Restore Settings JSON</string>
+    <string name="backup_exported">Settings backup saved</string>
+    <string name="backup_export_failed">Could not export settings</string>
+    <string name="backup_restored">Settings restored successfully</string>
+    <string name="backup_restore_failed">Invalid backup file</string>
+
+    <string name="search_play_store">Search "%1$s" on Play Store</string>
+    <string name="search_web">Search "%1$s" on Web</string>
+    <string name="recent_apps_header">Recent Apps</string>
+    <string name="search_contacts_header">Contacts</string>
+    <string name="search_shortcuts_header">Quick Shortcuts</string>
+    <string name="search_calc_copied">Copied %1$s</string>
+    <string name="search_contacts_permission_title">Search Phone Contacts</string>
+    <string name="search_contacts_permission_cta">Allow Access</string>
+    <string name="search_dial_number">Call %1$s</string>
+    <string name="search_bottom_pill_hint">Search apps, contacts &amp; math…</string>
+
+    <string name="torch_on_toast">Flashlight ON</string>
+    <string name="torch_off_toast">Flashlight OFF</string>
+    <string name="torch_unavailable">Flashlight not available on this device</string>
+
+    <string name="show_notification_badges_label">Notification Dots on Icons</string>
+    <string name="notification_listener_label">Lumen Notification Dots</string>
+    <string name="enable_notif_access_title">Enable Notification Dots</string>
+    <string name="enable_notif_access_msg">Allow Lumen Launcher to read active notifications so unread dots can appear on app icons.</string>
+
+    <string name="lock_home_layout_label">Lock Home Screen Layout</string>
+    <string name="home_layout_locked_toast">Home layout is locked (unlock in Settings)</string>
+    <string name="folder_color_option">Folder Color</string>
+    <string name="folder_color_default">Default Theme</string>
+    <string name="show_bottom_search_pill_label">Show Bottom Search Pill</string>
+    <string name="enable_second_home_page_label">2nd Home Screen Page (Swipe)</string>
+    <string name="move_to_home_page_2">Move to Home Page 2</string>
+    <string name="move_to_home_page_1">Move to Home Page 1</string>
+
+    <string name="accessibility_lock_label">Lumen Screen Lock</string>
+    <string name="accessibility_lock_description">Optional accessibility shortcut used only when you double-tap empty space on Lumen Launcher to lock the screen.</string>
+    <string name="enable_lock_service_title">Enable Double-Tap Lock</string>
+    <string name="enable_lock_service_msg">To lock the screen via double-tap without power button, enable "Lumen Screen Lock" in Accessibility Settings.</string>
+    <string name="lock_unsupported_android">Double-tap lock requires Android 9 or higher</string>
+
+    <plurals name="apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="hidden_apps_count">
+        <item quantity="one">%1$d app hidden</item>
+        <item quantity="other">%1$d apps hidden</item>
+    </plurals>
+    <plurals name="pinned_apps_count">
+        <item quantity="one">%1$d home item pinned</item>
+        <item quantity="other">%1$d home items pinned</item>
+    </plurals>
+
+    <string name="secure_folder_title">Secure Folder &amp; Private Space</string>
+    <string name="secure_folder_subtitle">Access Samsung Secure Folder, Private Space &amp; Work apps</string>
+    <string name="open_secure_folder_action">Open Secure Folder / Private Space</string>
+    <string name="pin_secure_app_action">Pin Secure App to Home</string>
+    <string name="no_secure_apps_found">No apps detected in Secure Folder or Private Space yet</string>
+    <string name="secure_folder_not_setup">Secure Folder or Private Space is not set up on this device</string>
+    <string name="category_header_count_format">%1$d apps</string>
+</resources>

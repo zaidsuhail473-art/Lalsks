@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetSystemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_glass_pill"
+    android:padding="6dp">
+
+    <FrameLayout
+        android:id="@+id/systemWidgetHostContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ImageButton
+        android:id="@+id/systemWidgetManageBtn"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_gravity="top|end"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/widget_options_title"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_cat_tools" />
+</FrameLayout>

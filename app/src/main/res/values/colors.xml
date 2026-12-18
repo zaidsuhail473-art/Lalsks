@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="accent_blue">#38BDF8</color>
+    <color name="accent_blue_dark">#0284C7</color>
+    <color name="settings_bg">#0C0E12</color>
+    <color name="settings_surface">#161920</color>
+    <color name="surface_card_subtle">#232730</color>
+    <color name="text_primary_dark">#F4F4F5</color>
+    <color name="text_muted_dark">#9CA3AF</color>
+    <color name="divider_dark">#272A33</color>
+    <color name="danger_red">#EF4444</color>
+
+    <color name="settings_bg_light">#F8FAFC</color>
+    <color name="settings_surface_light">#FFFFFF</color>
+    <color name="text_primary_light">#0F172A</color>
+    <color name="text_muted_light">#475569</color>
+    <color name="divider_light">#E2E8F0</color>
+</resources>
